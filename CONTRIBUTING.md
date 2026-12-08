@@ -25,7 +25,7 @@ This file holds the working rules specific to this repo.
 - Install: `pip install -e ".[dev]"` (or `make install`)
 - Test: `pytest -q --cov=weightcourt` (coverage floor 80%; `make test`)
 - Lint: `ruff check src tests` (`make lint`)
-- CI: `.github/workflows/ci.yml` runs lint and tests on Python 3.11 and 3.13 for every push to `main` and every PR.
+- CI: `.github/workflows/ci.yml` runs lint, a `pip-audit` dependency audit and tests on Python 3.11 and 3.13 for every push to `main` and every PR. `.github/workflows/secret-scan.yml` runs gitleaks on every push and PR, and Dependabot checks pip and GitHub Actions weekly.
 
 ## Layout
 
